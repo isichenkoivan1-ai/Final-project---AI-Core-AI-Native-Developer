@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToEat</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!------------------- Login Screen ------------------->
+    <section id="login-screen" class="screen">
+      <div class="login-card">
+        <h1 class="login-title">Login</h1>
+        <input type="text" id="username-input" class="text-input" placeholder="Username">
+        <input type="password" id="password-input" class="text-input" placeholder="Password">
+        <button id="login-btn" class="btn btn-red">Увійти</button>
+        <div id="login-error" class="error-message hidden">логін або пароль направильні</div>
+      </div>
+    </section>
+
+    <!------------------- Profile Screen ------------------->
+    <section id="profile-screen" class="screen hidden">
+      <header class="top-bar">
+        <button id="menu-btn" class="hamburger" aria-label="Меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <span class="app-title">ToEat</span>
+      </header>
+      <div class="profile-card">
+        <div class="profile-pic">👤</div>
+        <div class="profile-info">
+          <span class="profile-label">Username</span>
+          <span id="profile-username" class="profile-value"></span>
+        </div>
+      </div>
+    </section>
+
+    <!------------------- Menu Screen ------------------->
+    <section id="menu-screen" class="screen hidden">
+      <header class="top-bar">
+        <div id="profile-pic-menu" class="profile-pic-small" aria-label="Профіль">👤</div>
+        <span class="app-title">ToEat</span>
+        <div class="cart-top">
+          <span id="cart-count" class="cart-count">0</span>
+          <button id="cart-btn" class="cart-btn" aria-label="Кошик">🛒</button>
+        </div>
+      </header>
+      <nav class="menu-nav">
+        <button id="nav-categories" class="nav-btn">📋 Menu</button>
+        <button id="nav-blog" class="nav-btn">📝 Blog</button>
+        <button id="nav-search" class="nav-btn">🔍 Search</button>
+      </nav>
+    </section>
+
+    <!------------------- Categories Screen ------------------->
+    <section id="categories-screen" class="screen hidden">
+      <header class="top-bar">
+        <button id="categories-back-btn" class="back-btn" aria-label="Назад">←</button>
+        <span class="app-title">ToEat</span>
+        <div class="cart-top">
+          <span id="categories-cart-count" class="cart-count">0</span>
+          <button id="categories-cart-btn" class="cart-btn" aria-label="Кошик">🛒</button>
+        </div>
+      </header>
+      <div class="category-filters">
+        <button id="filter-all" class="filter-btn active">Всі</button>
+        <button id="filter-breakfast" class="filter-btn">Сніданок</button>
+        <button id="filter-lunch" class="filter-btn">Обід</button>
+        <button id="filter-dinner" class="filter-btn">Вечеря</button>
+      </div>
+      <main class="food-grid" id="food-grid"></main>
+    </section>
+
+    <!------------------- Search Screen ------------------->
+    <section id="search-screen" class="screen hidden">
+      <header class="top-bar">
+        <button id="search-back-btn" class="back-btn" aria-label="Назад">←</button>
+        <span class="app-title">ToEat</span>
+        <div class="cart-top">
+          <span id="search-cart-count" class="cart-count">0</span>
+          <button id="search-cart-btn" class="cart-btn" aria-label="Кошик">🛒</button>
+        </div>
+      </header>
+      <div class="search-container">
+        <input type="text" id="search-input" class="text-input" placeholder="Пошук...">
+        <main class="search-results" id="search-results"></main>
+      </div>
+    </section>
+
+    <!------------------- Blog List Screen ------------------->
+    <section id="blog-list-screen" class="screen hidden">
+      <header class="top-bar">
+        <button id="blog-back-btn" class="back-btn" aria-label="Назад">←</button>
+        <span class="app-title">ToEat</span>
+      </header>
+      <main class="blog-list" id="blog-list"></main>
+    </section>
+
+    <!------------------- Blog Detail Screen ------------------->
+    <section id="blog-detail-screen" class="screen hidden">
+      <header class="top-bar">
+        <button id="blog-detail-back-btn" class="back-btn" aria-label="Назад">←</button>
+        <span class="app-title">ToEat</span>
+      </header>
+      <main class="blog-detail" id="blog-detail"></main>
+    </section>
+
+    <!------------------- Purchases Screen ------------------->
+    <section id="purchases-screen" class="screen hidden">
+      <header class="top-bar">
+        <button id="back-btn" class="back-btn" aria-label="Назад">←</button>
+        <span class="app-title">ToEat</span>
+      </header>
+      <main class="purchases-list" id="purchases-list"></main>
+      <div id="purchase-total" class="purchase-total">0₴</div>
+      <button id="buy-btn" class="btn btn-green buy-btn">Buy</button>
+    </section>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
